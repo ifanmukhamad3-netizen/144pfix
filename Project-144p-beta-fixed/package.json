@@ -1,0 +1,28 @@
+{
+  "name": "project-144p",
+  "version": "1.0.0",
+  "private": true,
+  "description": "144p image editor with MongoDB-backed account authentication",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "connect-mongo": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "express-session": "^1.18.2",
+    "mongoose": "^9.13.6",
+    "nodemailer": "^10.6.7"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^12.0.0"
+  }
+}

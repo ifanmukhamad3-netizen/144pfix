@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/image/aga.png">
+    <link rel="stylesheet" href="css-js/app.css">
+    <link rel="stylesheet" href="css-js/nav-auth.css">
+    <link rel="stylesheet" href="css-js/edit-history.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="css-js/auth-nav.js" defer></script>
+    <script src="css-js/edit-history.js" defer></script>
+    <title>Riwayat Edit | PROJECT 144p</title>
+</head>
+<body class="app">
+    <main class="conteiner">
+        <a href="/" aria-label="PROJECT 144p">
+            <img src="assets/image/ico2.png" alt="144p" class="icon">
+        </a>
+        <nav class="nav" aria-label="Navigasi akun">
+            <div class="nav-tabs">
+                <a class="navbar" href="/">Editor</a>
+                <a class="navbar is-active" href="/riwayat.html" aria-current="page">Riwayat Edit</a>
+            </div>
+            <div class="auth-controls" id="authControls" aria-label="Akun pengguna">
+                <a class="navbar auth-link" href="/login.html">Login</a>
+                <a class="navbar auth-link" href="/register.html">Daftar</a>
+            </div>
+        </nav>
+
+        <section class="history-page" aria-labelledby="historyTitle">
+            <header class="history-header">
+                <div>
+                    <p class="history-eyebrow">PROJECT 144p</p>
+                    <h1 id="historyTitle">Riwayat Edit</h1>
+                    <p class="history-intro">Proyek gambar yang tersimpan di akun kamu.</p>
+                </div>
+                <a class="history-button history-button-primary" href="/">Buka editor</a>
+            </header>
+            <p class="history-status" id="historyStatus" role="status" aria-live="polite" hidden></p>
+            <div class="history-list" id="historyList" aria-live="polite">
+                <p class="history-loading">Memuat riwayat edit...</p>
+            </div>
+        </section>
+
+        <footer>
+            <p class="logo"><a href="https://github.com/Artup1945/Project-144p" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" style="color: rgb(0, 0, 0);"></i></a></p>
+        </footer>
+    </main>
+</body>
+</html>

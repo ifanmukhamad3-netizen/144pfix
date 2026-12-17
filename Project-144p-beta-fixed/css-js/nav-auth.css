@@ -1,0 +1,62 @@
+.nav {
+    position: relative;
+}
+
+.auth-controls {
+    position: absolute;
+    top: -90px;
+    right: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.auth-controls .auth-link {
+    min-width: 0;
+    color: #1e1e1e;
+    text-decoration: none;
+}
+
+.auth-controls .auth-link:hover {
+    background-color: #f3f4f6;
+}
+
+.auth-controls .auth-user {
+    max-width: 180px;
+    overflow: hidden;
+    color: #1e1e1e;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+    .auth-controls {
+        top: -84px;
+    }
+
+    .auth-controls .auth-link {
+        padding: 8px 10px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-controls {
+        top: -96px;
+        max-width: calc(100% - 90px);
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .auth-controls .auth-link {
+        padding: 8px 8px;
+        font-size: 0.75rem;
+    }
+
+    .auth-controls .auth-user {
+        max-width: 100px;
+    }
+}

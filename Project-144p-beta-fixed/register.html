@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/image/aga.png">
+    <link rel="stylesheet" href="css-js/auth.css">
+    <script src="css-js/auth-pages.js" defer></script>
+    <title>Daftar | PROJECT 144p</title>
+</head>
+<body>
+    <main class="auth-card">
+        <a class="brand" href="/">
+            <img src="assets/image/ico2.png" alt="">
+            <span>PROJECT 144p</span>
+        </a>
+        <h1>Buat akun</h1>
+        <p class="intro">Daftar untuk membuat akun 144p.</p>
+        <div class="notice" id="formStatus" role="status" aria-live="polite" hidden></div>
+
+        <form data-auth-form="register">
+            <label for="name">Nama lengkap</label>
+            <input id="name" name="name" type="text" maxlength="100" autocomplete="name" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" maxlength="254" autocomplete="email" required>
+
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" minlength="8" maxlength="72" autocomplete="new-password" required>
+
+            <label for="confirmPassword">Konfirmasi password</label>
+            <input id="confirmPassword" name="confirmPassword" type="password" minlength="8" maxlength="72" autocomplete="new-password" required>
+
+            <button type="submit">Daftar</button>
+        </form>
+
+        <p class="switch-link">Sudah punya akun? <a href="/login.html">Masuk</a></p>
+        <a class="home-link" href="/">Kembali ke 144p</a>
+    </main>
+</body>
+</html>
