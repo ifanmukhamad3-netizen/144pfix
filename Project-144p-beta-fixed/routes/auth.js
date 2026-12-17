@@ -142,7 +142,13 @@ router.post('/forgot-password', verifyCsrf, forgotPasswordLimiter, async (reques
         await user.save();
 
         const resetUrl = `${getAppUrl()}/reset-password.html?token=${token}`;
-        await mailer.sendPasswordResetEmail({ to: user.email, name: user.name, resetUrl });
+        const emailResult = await mailer.sendPasswordResetEmail({
+    to: user.email,
+    name: user.name,
+    resetUrl
+});
+
+console.log('[RESET PASSWORD] Hasil pengiriman email:', emailResult);
     }
 
     return response.json({ message: GENERIC_RESET_MESSAGE });
